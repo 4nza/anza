@@ -1,0 +1,25 @@
+{
+  "name": "anza",
+  "version": "1.0.0",
+  "description": "Anza — premium single-page site for Anime Pixel Legends",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "playwright test",
+    "test:subpath": "node tests/subpath-check.mjs",
+    "check": "tsc"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "gsap": "^3.15.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4"
+  },
+  "private": true,
+  "type": "module"
+}

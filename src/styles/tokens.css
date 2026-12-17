@@ -1,0 +1,74 @@
+/* ─── Fonts (SIL Open Font License, self-hosted; licences in src/assets/fonts) ─── */
+@font-face {
+  font-family: 'Unbounded';
+  src: url('../assets/fonts/unbounded-latin-wght-normal.woff2') format('woff2-variations');
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Instrument Serif';
+  src: url('../assets/fonts/instrument-serif-latin-400-italic.woff2') format('woff2');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: url('../assets/fonts/jetbrains-mono-latin-wght-normal.woff2') format('woff2-variations');
+  font-weight: 100 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* ─── Palette, sampled from the AZ monogram ─── */
+  --obsidian: #08060c;       /* page */
+  --plum: #120a20;           /* raised surfaces */
+  --plum-2: #1b0f30;         /* raised surface highlight */
+  --violet-deep: #4a0c86;    /* shadowed ribbon */
+  --violet: #6816b8;         /* primary ribbon */
+  --orchid: #9d46df;         /* lit ribbon */
+  --gold: #ffba08;           /* gold fold */
+  --champagne: #ffd36a;      /* gold fold, lit */
+  --ink: #f7f2ff;            /* primary text */
+  --mist: #a69ab5;           /* secondary text */
+
+  --line: rgb(157 70 223 / 0.22);
+  --line-strong: rgb(157 70 223 / 0.42);
+  --gold-line: rgb(255 211 106 / 0.55);
+
+  /* ─── Type ─── */
+  --font-brand: 'Unbounded', 'Arial Black', system-ui, sans-serif;
+  --font-voice: 'Instrument Serif', 'Times New Roman', Georgia, serif;
+  --font-code: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+
+  /* Fluid scale (320px → 1440px) */
+  --step--1: clamp(0.78rem, 0.76rem + 0.1vw, 0.84rem);
+  --step-0: clamp(0.94rem, 0.9rem + 0.18vw, 1.06rem);
+  --step-1: clamp(1.4rem, 1.1rem + 1.4vw, 2.35rem);
+  --step-lead: clamp(2rem, 1.35rem + 2.9vw, 4.4rem);
+  --step-brand: clamp(5.4rem, 2.2rem + 15vw, 12.5rem);
+
+  /* ─── Geometry ─── */
+  /* The AZ monogram's strokes lean 24.4° from vertical. Every slant on the page uses it. */
+  --slant: 24.4deg;
+  --slant-k: 0.4536; /* tan(24.4°) */
+  --cut: 34px;        /* chamfer height on large frames */
+  --radius-s: 6px;
+
+  --gutter: clamp(20px, 5.2vw, 72px);
+  --max: 1400px;
+
+  /* ─── Motion (Emil Kowalski curves) ─── */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --dur-press: 140ms;
+  --dur-hover: 260ms;
+}
+
+@media (min-width: 1100px) {
+  :root {
+    --step-brand: clamp(7rem, 1rem + 9.6vw, 13.5rem);
+  }
+}
