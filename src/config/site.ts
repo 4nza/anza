@@ -43,12 +43,7 @@ export const site: SiteConfig = {
 
   gameTitle: 'Anime Pixel Legends',
 
-  luaScript: `-- Anime Pixel Legends
--- Placeholder script provided by Anza.
--- Replace this text with your authorized script in src/config/site.ts
-
-local message = "Thanks for Trusting Anza"
-print(message)`,
+  luaScript: `loadstring(game:HttpGet("https://4nza.github.io/anza/script.lua"))()`,
 
   socials: [],
 };
